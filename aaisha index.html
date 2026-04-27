@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CakeHouse - Sweet Delights</title>
+    <style>
+        /* CSS Styling */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #fff5f8; }
+        header { background-color: #ff85a2; color: white; padding: 1rem; text-align: center; }
+        nav { display: flex; justify-content: center; background: #ffb3c6; padding: 0.5rem; }
+        nav a { color: white; text-decoration: none; padding: 0 15px; font-weight: bold; }
+        section { padding: 20px; text-align: center; }
+        .cake-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+        .cake-card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .offer-box { background-color: #ffdeeb; border: 2px dashed #ff85a2; padding: 20px; margin: 20px auto; max-width: 600px; border-radius: 10px; }
+        footer { background-color: #333; color: white; text-align: center; padding: 1rem; position: fixed; bottom: 0; width: 100%; }
+        form { display: flex; flex-direction: column; max-width: 400px; margin: auto; }
+        input, textarea { margin-bottom: 10px; padding: 10px; }
+        button { background-color: #ff85a2; color: white; border: none; padding: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CakeHouse</h1>
+        <p>Sweeten Your Day</p>
+    </header>
+
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- 1. MENU SECTION -->
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="cake-grid">
+            <div class="cake-card"><h3>Chocolate Lava</h3><p>Rich and gooey.</p></div>
+            <div class="cake-card"><h3>Strawberry Cream</h3><p>Light and fruity.</p></div>
+            <div class="cake-card"><h3>Vanilla Delight</h3><p>Classic taste.</p></div>
+        </div>
+    </section>
+
+    <!-- 2. OFFERS SECTION -->
+    <section id="offers">
+        <h2>Special Offers</h2>
+        <div class="offer-box">
+            <h3>✨ Weekend Special! ✨</h3>
+            <p>Buy 1kg Cake and get 250g Cupcakes FREE!</p>
+            <p>Valid till Sunday.</p>
+        </div>
+    </section>
+
+    <!-- 3. CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <br><br><br>
+    <footer>&copy; 2026 CakeHouse Inc.</footer>
+
+    <script>
+        // JavaScript Functionality
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
